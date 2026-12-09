@@ -1,6 +1,6 @@
 ---
 title: Legislação
-when: "Antes de filtrar por norma, usar o parâmetro assunto, ler uma tabela de anexo ou paginar temas, e na dúvida entre legislacao_buscar, legislacao_grep e legislacao_ler."
+when: "Antes de filtrar por norma, usar o parâmetro assunto ou ler uma tabela de anexo, e na dúvida entre legislacao_buscar, legislacao_grep e legislacao_ler."
 ---
 
 # Legislação
@@ -48,14 +48,9 @@ como sinônimo ou citado no resumo curado. Esses resultados vêm marcados (`matc
 ocorrências literais**: diga isso ao usuário ("o termo não aparece no texto da norma; o dispositivo foi associado a
 ele pela curadoria").
 
-## `filtrar_por_tema`: temas curados
-
-Sem `theme`, devolve a lista de temas organizados por especialistas. Com `theme`, devolve os dispositivos do tema,
-em páginas: se o usuário quer o panorama completo, avance com `page`.
-
 ## O parâmetro `assunto`
 
-Nas ferramentas `legislacao_buscar`, `legislacao_grep` e `filtrar_por_tema`, quando elas o oferecem, o parâmetro opcional `assunto` lê só
+Nas ferramentas `legislacao_buscar` e `legislacao_grep`, quando elas o oferecem, o parâmetro opcional `assunto` lê só
 as normas de um **assunto público** (ex.: reforma tributária), no lugar do perfil ativo. Os códigos disponíveis vêm
 em `menu` e `situacao_conta`. Use-o quando a pergunta for desse assunto; sem ele, vale o perfil ativo.
 
@@ -75,4 +70,4 @@ em `menu` e `situacao_conta`. Use-o quando a pergunta for desse assunto; sem ele
 | "Preciso do texto dos arts. 6, 18 e 75" | `legislacao_ler` com as três referências numa chamada |
 | "Onde aparece a sigla PCA?" | `legislacao_grep` com "PCA" |
 | "Qual o limite atual da dispensa por valor?" | `legislacao_ler` do art. 75 e `legislacao_buscar` pelo decreto que atualiza os valores |
-| "O que dá para consultar aqui?" | `filtrar_por_tema` sem tema, ou `menu` |
+| "O que dá para consultar aqui?" | `menu` |
