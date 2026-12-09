@@ -1,6 +1,6 @@
 ---
 name: guia-vectorgov
-description: "Guia de uso das ferramentas do VectorGov para responder com fonte verificável sobre licitações e contratações públicas: legislação vigente (Lei 14.133/2021 e normas correlatas), jurisprudência do TCU e catálogo oficial de compras (CATMAT/CATSER). Diz qual ferramenta usar em cada pedido (artigo exato, termo literal, busca por assunto, temas, acórdãos, catálogo, painéis), como citar com o link de evidência, o que fazer quando a busca vem vazia, como tratar perfis de acervo e limites de uso, e quando abrir as skills de tarefa do catálogo, como a de pesquisa de preços. Use em qualquer pergunta sobre licitação, contrato administrativo, pregão, dispensa, inexigibilidade, ETP, termo de referência, edital, sanção, registro de preços, acórdão do TCU ou código de item do catálogo, inclusive em pedidos vagos como 'me ajuda com licitação' ou 'o que diz a lei'."
+description: "Guia de uso das ferramentas do VectorGov para responder com fonte verificável sobre licitações e contratações públicas: legislação vigente (Lei 14.133/2021 e normas correlatas), jurisprudência do TCU e catálogo oficial de compras (CATMAT/CATSER). Diz qual ferramenta usar em cada pedido (artigo exato, termo literal, busca por assunto, acórdãos, catálogo, painéis), como citar com o link de evidência, o que fazer quando a busca vem vazia, como tratar perfis de acervo e limites de uso, e quando abrir as skills de tarefa do catálogo, como a de pesquisa de preços. Use em qualquer pergunta sobre licitação, contrato administrativo, pregão, dispensa, inexigibilidade, ETP, termo de referência, edital, sanção, registro de preços, acórdão do TCU ou código de item do catálogo, inclusive em pedidos vagos como 'me ajuda com licitação' ou 'o que diz a lei'."
 ---
 
 # Guia das ferramentas do VectorGov
@@ -59,7 +59,7 @@ Fora da base, e como reagir:
 | ler um artigo, parágrafo ou inciso que ele já sabe qual é | `legislacao_ler` (até 20 referências por chamada) | `legislacao.md` |
 | saber onde aparece uma sigla ou expressão literal (ETP, PCA, "dispensa eletrônica") | `legislacao_grep` | `legislacao.md` |
 | entender um tema ("o que a lei diz sobre…", "como funciona…") | `legislacao_buscar`, a busca padrão | `legislacao.md` |
-| explorar o que existe, sem saber o que perguntar | `filtrar_por_tema` ou `menu` | `legislacao.md` |
+| explorar o que existe, sem saber o que perguntar | `menu` | seção "Primeiro contato" |
 | saber o que o TCU decidiu ou entende sobre um tema | `acordaos_buscar` | `acordaos.md` |
 | achar uma expressão literal nos acórdãos | `acordaos_grep` | `acordaos.md` |
 | contar ou listar acórdãos por relator, ano ou colegiado, ou saber se existe algum | `acordaos_navegar` | `acordaos.md` |
@@ -129,8 +129,7 @@ Antes de concluir, confira três coisas:
 
 1. Reformule com sinônimos jurídicos, abra a sigla ("ETP" → "estudo técnico preliminar") ou simplifique a frase.
 2. Para sigla ou termo técnico, tente a busca literal (`legislacao_grep` ou `acordaos_grep`).
-3. Para tema amplo, tente `filtrar_por_tema`.
-4. Só então diga que não encontrou, conte o que buscou e sugira outra formulação.
+3. Só então diga que não encontrou, conte o que buscou e sugira outra formulação.
 
 As buscas por significado devolvem uma **janela** dos melhores resultados. "Não apareceu na busca" não prova que
 não existe. A prova de que algo não existe vem das ferramentas que contam o total: `navegar_catalogo` e
@@ -190,7 +189,7 @@ está lendo este guia, não precisa abri-lo de novo pelo catálogo.
 Cada módulo é um arquivo em `references/`. Se este roteiro veio da ferramenta `skill_abrir`, leia o módulo com
 `skill_ler`, passando o slug, a versão e o caminho do índice. Se veio como pasta de skill instalada, leia o arquivo.
 
-- `references/legislacao.md`: as quatro ferramentas de legislação, os filtros, o parâmetro `assunto`, as tabelas
+- `references/legislacao.md`: as três ferramentas de legislação, os filtros, o parâmetro `assunto`, as tabelas
   de anexos e exemplos.
 - `references/acordaos.md`: as quatro ferramentas de acórdãos e a regra da peça (ACORDAO, VOTO, enunciado).
 - `references/catalogo.md`: o catálogo de compras, os itens inativos, as unidades e as planilhas.
