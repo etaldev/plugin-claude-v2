@@ -1,7 +1,7 @@
 {
   "name": "vectorgov-v2",
   "version": "1.1.0",
-  "description": "Pesquisa jurídica em licitações e contratações públicas, com fonte verificável: legislação vigente (Lei 14.133/2021 e normas correlatas), jurisprudência do TCU, catálogo oficial de compras (CATMAT/CATSER) e skills de método da fase preparatória. Cada resposta traz o link da fonte.",
+  "description": "Pesquisa jurídica em licitações e contratações públicas, com fonte verificável: legislação vigente (Lei 14.133/2021 e normas correlatas), jurisprudência do TCU, catálogo oficial de compras (CATMAT/CATSER) e skills de método da fase preparatória. A leitura de um dispositivo traz o link para o trecho destacado na norma e para o PDF original, e a busca por assunto, o link para conferir cada dispositivo.",
   "author": {
     "name": "VectorGov",
     "url": "https://vectorgov.io"

@@ -8,7 +8,7 @@ O que o VectorGov consulta:
 - os pareceres da AGU sobre licitações e contratos;
 - o catálogo oficial de compras (CATMAT/CATSER).
 
-Cada resultado de legislação e de acórdão traz o link para o trecho exato da fonte.
+A leitura de um artigo, parágrafo ou inciso traz o link para o trecho destacado na norma e para o PDF original, e a busca por assunto traz o link para conferir cada dispositivo.
 
 ## Instalação
 

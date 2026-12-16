@@ -17,7 +17,7 @@ Este plugin conecta o Claude ao VectorGov e instala o **Guia das ferramentas do 
 - **Conduzir a pesquisa de preços** pela IN SEGES/ME nº 65/2021, com os preços praticados nas compras públicas, a memória de cálculo, o mapa e o relatório.
 - **Abrir skills de método** da fase preparatória da contratação, que ficam no catálogo de skills do próprio VectorGov.
 
-Cada resultado de legislação e de acórdão traz o link para a fonte, para você conferir a citação.
+A leitura de um dispositivo traz o link para o trecho destacado na norma e para o PDF original, e a busca por assunto traz o link de cada dispositivo, para você conferir a citação.
 
 ## Como começar
 
