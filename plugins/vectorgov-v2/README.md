@@ -8,17 +8,26 @@ Este plugin conecta o Claude ao VectorGov e instala o **Guia das ferramentas do 
 
 - **Ler o texto de um dispositivo:** peça um artigo, parágrafo ou inciso e receba o texto na redação vigente, com o link para o trecho exato da norma.
 - **Buscar por assunto na legislação:** a Lei 14.133/2021 e as normas correlatas, como decretos e instruções normativas.
+- **Ler os anexos publicados das normas** e consultar as tabelas de anexo pelo código, como as da reforma tributária no acervo desse assunto.
 - **Localizar um termo exato:** siglas e expressões literais nas normas e nos acórdãos.
 - **Pesquisar a jurisprudência do TCU** sobre licitações e contratos, com a leitura do inteiro teor.
+- **Consultar as súmulas vigentes do TCU** por assunto, por termo exato ou pelo número.
+- **Pesquisar os pareceres da AGU** sobre licitações e contratos e ler os trechos, com a procedência de cada parecer.
 - **Achar o código do item no catálogo oficial de compras** (CATMAT e CATSER), um a um ou a partir de uma lista de descritivos.
 - **Conduzir a pesquisa de preços** pela IN SEGES/ME nº 65/2021, com os preços praticados nas compras públicas, a memória de cálculo, o mapa e o relatório.
 - **Abrir skills de método** da fase preparatória da contratação, que ficam no catálogo de skills do próprio VectorGov.
 
-Cada resultado de legislação e de acórdão traz o link para a fonte, para você conferir a citação.
+A leitura de um dispositivo traz o link para o trecho destacado na norma e para o PDF original, e a busca por assunto traz o link de cada dispositivo, para você conferir a citação.
 
 ## Como começar
 
-1. Instale o plugin.
+1. Instale o plugin. No Claude Code:
+
+   ```
+   /plugin marketplace add etaldev/plugin-claude-v2
+   /plugin install vectorgov-v2@vectorgov-v2
+   ```
+
 2. Na primeira consulta, entre com a sua conta do [vectorgov.io](https://vectorgov.io). Se ainda não tem conta, crie uma na mesma tela.
 3. Faça o pedido em português, como faria a um colega.
 
@@ -57,4 +66,4 @@ No Claude Code, atualize o marketplace e depois o plugin, e reinicie a sessão:
 
 ## Licença
 
-MIT.
+MIT. O texto está no arquivo `LICENSE`.
