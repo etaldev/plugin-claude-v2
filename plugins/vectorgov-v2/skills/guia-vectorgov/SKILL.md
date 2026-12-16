@@ -1,6 +1,6 @@
 ---
 name: guia-vectorgov
-description: "Guia de uso das ferramentas do VectorGov para responder com fonte verificável sobre licitações e contratações públicas: legislação vigente (Lei 14.133/2021 e normas correlatas), jurisprudência do TCU e catálogo oficial de compras (CATMAT/CATSER). Diz qual ferramenta usar em cada pedido (artigo exato, termo literal, busca por assunto, acórdãos, catálogo, painéis), como citar com o link de evidência, o que fazer quando a busca vem vazia, como tratar perfis de acervo e limites de uso, e quando abrir as skills de tarefa do catálogo, como a de pesquisa de preços. Use em qualquer pergunta sobre licitação, contrato administrativo, pregão, dispensa, inexigibilidade, ETP, termo de referência, edital, sanção, registro de preços, acórdão do TCU ou código de item do catálogo, inclusive em pedidos vagos como 'me ajuda com licitação' ou 'o que diz a lei'."
+description: "Guia de uso das ferramentas do VectorGov para responder com fonte verificável sobre licitações e contratações públicas: legislação vigente (Lei 14.133/2021 e normas correlatas), jurisprudência do TCU e catálogo oficial de compras (CATMAT/CATSER). Diz qual ferramenta usar em cada pedido (artigo exato, termo literal, busca por assunto, tabelas e anexos de normas, acórdãos, catálogo, painéis), como citar com o link de evidência, o que fazer quando a busca vem vazia, como tratar perfis de acervo e limites de uso, e quando abrir as skills de tarefa do catálogo, como a de pesquisa de preços. Use em qualquer pergunta sobre licitação, contrato administrativo, pregão, dispensa, inexigibilidade, ETP, termo de referência, edital, sanção, registro de preços, acórdão do TCU, código de item do catálogo ou alíquota de IBS e CBS de um produto nas tabelas da reforma tributária, inclusive em pedidos vagos como 'me ajuda com licitação' ou 'o que diz a lei'."
 ---
 
 # Guia das ferramentas do VectorGov
@@ -35,6 +35,10 @@ módulos listados no fim.
   perfis de acervo, como o de um tribunal ou de uma empresa estatal. Veja o módulo `references/acervos-e-paineis.md`.
 - **Assuntos públicos**, como a reforma tributária, lidos pelo parâmetro `assunto` das ferramentas de legislação.
   A lista de códigos vem nas ferramentas `menu` e `situacao_conta`.
+- **Tabelas e anexos das normas.** As tabelas da reforma tributária (alíquota zero, reduções, cesta básica, listas de
+  bens e de serviços por NCM ou NBS, taxas de depreciação) são lidas linha a linha pela `consultar_tabela`; o texto
+  dos anexos de outras normas, como os da IN 5/2017, pela `legislacao_ler_anexo`. A busca por assunto raramente traz
+  a linha certa de uma tabela.
 - **Constituição Federal e ADCT**, num assunto público próprio. A citação de um dispositivo deles é lida pela
   `legislacao_ler` sem o parâmetro ("Art. 37, inciso XXI da Constituição Federal", "Art. 76 do ADCT"); a busca por
   tema neles usa o código do assunto. No resultado, o `document_id` é `CONSTITUICAO-1988` ou `ADCT-1988`, e o link do
@@ -57,6 +61,8 @@ Fora da base, e como reagir:
 | O usuário quer… | Ferramenta | Detalhe em |
 |---|---|---|
 | ler um artigo, parágrafo ou inciso que ele já sabe qual é | `legislacao_ler` (até 20 referências por chamada) | `legislacao.md` |
+| ler um anexo de norma ou um item dele: a pergunta cita o anexo ("Anexo IV da IN 5/2017", "o modelo do anexo"), ou a norma e o artigo que remete a ele | `legislacao_ler_anexo` (documento e anexo; anexo longo por intervalo de linhas) | `legislacao.md` |
+| saber se um bem, produto, insumo ou serviço tem alíquota zero, redução, isenção, suspensão ou regime específico, se está na cesta básica ou numa lista de anexo, ou qual a taxa de depreciação dele, mesmo sem código NCM ou NBS na pergunta | `consultar_tabela`, com o `assunto` da reforma tributária quando a tabela é dela | `legislacao.md` |
 | saber onde aparece uma sigla ou expressão literal (ETP, PCA, "dispensa eletrônica") | `legislacao_grep` | `legislacao.md` |
 | entender um tema ("o que a lei diz sobre…", "como funciona…") | `legislacao_buscar`, a busca padrão | `legislacao.md` |
 | explorar o que existe, sem saber o que perguntar | `menu` | seção "Primeiro contato" |
@@ -133,7 +139,8 @@ Antes de concluir, confira três coisas:
 
 As buscas por significado devolvem uma **janela** dos melhores resultados. "Não apareceu na busca" não prova que
 não existe. A prova de que algo não existe vem das ferramentas que contam o total: `navegar_catalogo` e
-`acordaos_navegar`. Uma resposta com `cursor` ou `next_cursor` está incompleta.
+`acordaos_navegar`; numa tabela de anexo, o `nao_consta` da `consultar_tabela` por código. Uma resposta com
+`cursor` ou `next_cursor` está incompleta.
 
 ## Limites e erros
 
@@ -189,8 +196,8 @@ está lendo este guia, não precisa abri-lo de novo pelo catálogo.
 Cada módulo é um arquivo em `references/`. Se este roteiro veio da ferramenta `skill_abrir`, leia o módulo com
 `skill_ler`, passando o slug, a versão e o caminho do índice. Se veio como pasta de skill instalada, leia o arquivo.
 
-- `references/legislacao.md`: as três ferramentas de legislação, os filtros, o parâmetro `assunto`, as tabelas
-  de anexos e exemplos.
+- `references/legislacao.md`: as ferramentas de legislação, a leitura de anexo, a consulta de tabela, os filtros,
+  o parâmetro `assunto` e exemplos.
 - `references/acordaos.md`: as quatro ferramentas de acórdãos e a regra da peça (ACORDAO, VOTO, enunciado).
 - `references/catalogo.md`: o catálogo de compras, os itens inativos, as unidades e as planilhas.
 - `references/acervos-e-paineis.md`: perfis de acervo, troca de perfil, painéis interativos e a conferência de

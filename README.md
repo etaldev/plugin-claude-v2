@@ -4,7 +4,8 @@ Plugin do VectorGov para o Claude Code e o Cowork. Ele conecta o VectorGov e ins
 
 O que o VectorGov consulta:
 - a legislação de licitações e contratações públicas (Lei 14.133/2021 e normas correlatas), na redação vigente;
-- a jurisprudência do TCU sobre licitações e contratos;
+- a jurisprudência do TCU sobre licitações e contratos, com as súmulas vigentes;
+- os pareceres da AGU sobre licitações e contratos;
 - o catálogo oficial de compras (CATMAT/CATSER).
 
 Cada resultado de legislação e de acórdão traz o link para o trecho exato da fonte.
@@ -31,4 +32,4 @@ Depois de atualizar, reinicie a sessão.
 
 ## Licença
 
-MIT.
+MIT. O texto está no arquivo `LICENSE`.
