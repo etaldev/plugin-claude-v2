@@ -13,6 +13,7 @@ Este plugin conecta o Claude ao VectorGov e instala o **Guia das ferramentas do 
 - **Pesquisar a jurisprudência do TCU** sobre licitações e contratos, com a leitura do inteiro teor.
 - **Consultar as súmulas vigentes do TCU** por assunto, por termo exato ou pelo número.
 - **Pesquisar os pareceres da AGU** sobre licitações e contratos e ler os trechos, com a procedência de cada parecer.
+- **Consultar as Orientações Normativas da AGU e os Enunciados da CGU** por assunto, por termo exato ou pelo número e ano, com a situação de cada uma: vigente, revogada ou com nova redação.
 - **Achar o código do item no catálogo oficial de compras** (CATMAT e CATSER), um a um ou a partir de uma lista de descritivos.
 - **Conduzir a pesquisa de preços** pela IN SEGES/ME nº 65/2021, com os preços praticados nas compras públicas, a memória de cálculo, o mapa e o relatório.
 - **Abrir skills de método** da fase preparatória da contratação, que ficam no catálogo de skills do próprio VectorGov.
