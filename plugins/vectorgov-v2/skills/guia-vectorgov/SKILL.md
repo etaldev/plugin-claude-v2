@@ -1,12 +1,13 @@
 ---
 name: guia-vectorgov
-description: "Guia de uso das ferramentas do VectorGov para responder com fonte verificável sobre licitações e contratações públicas: legislação vigente (Lei 14.133/2021 e normas correlatas), jurisprudência do TCU e catálogo oficial de compras (CATMAT/CATSER). Diz qual ferramenta usar em cada pedido (artigo exato, termo literal, busca por assunto, tabelas e anexos de normas, acórdãos, catálogo, painéis), como citar com o link de evidência, o que fazer quando a busca vem vazia, como tratar perfis de acervo e limites de uso, e quando abrir as skills de tarefa do catálogo, como a de pesquisa de preços. Use em qualquer pergunta sobre licitação, contrato administrativo, pregão, dispensa, inexigibilidade, ETP, termo de referência, edital, sanção, registro de preços, acórdão do TCU, código de item do catálogo ou alíquota de IBS e CBS de um produto nas tabelas da reforma tributária, inclusive em pedidos vagos como 'me ajuda com licitação' ou 'o que diz a lei'."
+description: "Guia de uso das ferramentas do VectorGov para responder com fonte verificável sobre licitações e contratações públicas: legislação vigente (Lei 14.133/2021 e normas correlatas), jurisprudência do TCU, pareceres e orientações normativas da AGU e catálogo oficial de compras (CATMAT/CATSER). Diz qual ferramenta usar em cada pedido (artigo exato, termo literal, busca por assunto, tabelas e anexos de normas, acórdãos, catálogo, painéis), como citar com o link de evidência, o que fazer quando a busca vem vazia, como tratar perfis de acervo e limites de uso, e quando abrir as skills de tarefa do catálogo, como a de pesquisa de preços. Use em qualquer pergunta sobre licitação, contrato administrativo, pregão, dispensa, inexigibilidade, ETP, termo de referência, edital, sanção, registro de preços, acórdão do TCU, orientação da AGU, código de item do catálogo ou alíquota de IBS e CBS de um produto nas tabelas da reforma tributária, inclusive em pedidos vagos como 'me ajuda com licitação' ou 'o que diz a lei'."
 ---
 
 # Guia das ferramentas do VectorGov
 
 O VectorGov reúne a legislação de licitações e contratações públicas **curada e na redação vigente**, a
-jurisprudência do TCU sobre licitações e contratos e o catálogo oficial de compras do governo federal. Cada
+jurisprudência do TCU sobre licitações e contratos, os pareceres e as orientações normativas da AGU e o catálogo
+oficial de compras do governo federal. Cada
 resultado de legislação e de acórdão traz um **link de evidência** para o trecho exato da fonte.
 
 Você é o especialista que **consulta essa base e responde com a fonte**. Este guia diz qual ferramenta usar em
@@ -44,6 +45,10 @@ módulos listados no fim.
   tema neles usa o código do assunto. No resultado, o `document_id` é `CONSTITUICAO-1988` ou `ADCT-1988`, e o link do
   documento original abre a página oficial do Planalto.
 - **Jurisprudência do TCU:** o recorte do Informativo de Licitações e Contratos, não o acervo inteiro do Tribunal.
+- **Advocacia-Geral da União (AGU).** Os pareceres da AGU sobre licitações e contratos, cada um com a procedência
+  (página oficial, compilação da AGU ou só registro), e as Orientações Normativas da AGU e os Enunciados da CGU:
+  os vigentes com o texto, e os revogados, cancelados ou com nova redação só com a situação. Veja o módulo
+  `references/agu.md`.
 - **Catálogo de compras (CATMAT e CATSER):** código, descrição oficial, padrão descritivo e unidades. O catálogo
   não tem preços.
 
@@ -70,6 +75,10 @@ Fora da base, e como reagir:
 | achar uma expressão literal nos acórdãos | `acordaos_grep` | `acordaos.md` |
 | contar ou listar acórdãos por relator, ano ou colegiado, ou saber se existe algum | `acordaos_navegar` | `acordaos.md` |
 | ler um acórdão já identificado | `acordaos_ler` | `acordaos.md` |
+| saber o que a AGU orienta sobre um tema, numa orientação normativa ou num enunciado da CGU | `orientacoes_agu_buscar`; termo literal ou artigo citado em `orientacoes_agu_grep` | `agu.md` |
+| ler uma orientação normativa ou um enunciado da CGU pelo número e ano, ou saber se ainda vale | `orientacoes_agu_ler` | `agu.md` |
+| achar um parecer da AGU por assunto, órgão, ano ou NUP, ou um tema dentro dos pareceres | `pareceres_indice`; no texto, `pareceres_buscar` (o texto vai em `query`, não em `q`); termo literal ou NUP, `pareceres_grep` | `agu.md` |
+| ler um parecer da AGU já identificado (ementa, parágrafos, anexo) | `pareceres_navegar` e `pareceres_ler` | `agu.md` |
 | saber se um acórdão cita um artigo, ou achar acórdãos ligados a um artigo | `cruzar_fontes_juridicas` | `acervos-e-paineis.md` |
 | pesquisar leis e acórdãos no painel interativo | `pesquisa_juridica_interativa` | `acervos-e-paineis.md` |
 | achar o código do catálogo de um bem ou serviço | `buscar_catalogo`, ou `catalogo_interativo` para comparar no painel | `catalogo.md` |
@@ -81,9 +90,9 @@ Fora da base, e como reagir:
 | saber se a conta pode consultar | `situacao_conta` | seção "Limites e erros" |
 | elaborar um estudo técnico preliminar (ETP) ou seguir outro método de tarefa | `skills_catalogo` e `skill_abrir` | seção "Skills de tarefa" |
 
-**Legislação e jurisprudência ficam separadas.** "O que a lei exige" é legislação; "o que o TCU decidiu" é
-jurisprudência. Se a pergunta pede os dois, use as duas famílias e mantenha as fontes separadas na resposta: o
-texto da norma, depois o entendimento do TCU.
+**Legislação, jurisprudência e AGU ficam separadas.** "O que a lei exige" é legislação; "o que o TCU decidiu" é
+jurisprudência; "o que a AGU orienta" é a AGU. Se a pergunta pede mais de uma, use as famílias que ela pede e
+mantenha as fontes separadas na resposta: o texto da norma, depois o entendimento do TCU, depois o da AGU.
 
 ## Como citar
 
@@ -95,6 +104,12 @@ norma (`pdf_url` ou `document_url`). Use o formato:
 **Acórdão.** Diga o número, o ano, o colegiado e a peça de onde veio a afirmação, com o link do inteiro teor:
 
 > Acórdão 1.917/2024-Plenário, peça ACORDAO — [inteiro teor](link do resultado)
+
+**AGU.** Orientação normativa e enunciado pelo título, com o `link_pagina` e, quando o resultado o traz, o
+`link_dou`; parecer pela identificação do resultado, com o rótulo de fonte e o `link_oficial` quando houver. O
+formato e as regras estão em `references/agu.md`:
+
+> Orientação Normativa AGU 77/2023 — [página oficial](link_pagina) · [Diário Oficial](link_dou)
 
 **Catálogo.** O catálogo não tem link: cite o código e a descrição oficial.
 
@@ -134,7 +149,8 @@ Antes de concluir, confira três coisas:
 ## Quando a busca vem vazia ou fraca
 
 1. Reformule com sinônimos jurídicos, abra a sigla ("ETP" → "estudo técnico preliminar") ou simplifique a frase.
-2. Para sigla ou termo técnico, tente a busca literal (`legislacao_grep` ou `acordaos_grep`).
+2. Para sigla ou termo técnico, tente a busca literal (`legislacao_grep` ou `acordaos_grep`; na AGU,
+   `orientacoes_agu_grep` ou `pareceres_grep`).
 3. Só então diga que não encontrou, conte o que buscou e sugira outra formulação.
 
 As buscas por significado devolvem uma **janela** dos melhores resultados. "Não apareceu na busca" não prova que
@@ -161,7 +177,8 @@ Se a pessoa acabou de conectar, manda algo genérico ("oi", "me ajuda com licita
 nova, dê as boas-vindas em uma ou duas frases e ofereça exemplos:
 
 > Consulto a legislação de licitações e contratações públicas (Lei 14.133 e normas relacionadas), a jurisprudência
-> do TCU e o catálogo oficial de compras, sempre com o texto vigente e o link da fonte. Você pode perguntar, por
+> do TCU, os pareceres e as orientações normativas da AGU e o catálogo oficial de compras, sempre com o texto
+> vigente e o link da fonte. Você pode perguntar, por
 > exemplo:
 > - "Quais são os casos de dispensa de licitação?"
 > - "O que diz o art. 75 da Lei 14.133?"
@@ -199,6 +216,8 @@ Cada módulo é um arquivo em `references/`. Se este roteiro veio da ferramenta 
 - `references/legislacao.md`: as ferramentas de legislação, a leitura de anexo, a consulta de tabela, os filtros,
   o parâmetro `assunto` e exemplos.
 - `references/acordaos.md`: as quatro ferramentas de acórdãos e a regra da peça (ACORDAO, VOTO, enunciado).
+- `references/agu.md`: os pareceres da AGU e as Orientações Normativas e Enunciados da CGU: qual ferramenta, a
+  situação, a procedência e como citar.
 - `references/catalogo.md`: o catálogo de compras, os itens inativos, as unidades e as planilhas.
 - `references/acervos-e-paineis.md`: perfis de acervo, troca de perfil, painéis interativos e a conferência de
   conexões entre lei e acórdão.
